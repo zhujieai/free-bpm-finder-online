@@ -22,7 +22,6 @@
   --control-line: #5F7398; /* control edges on surface: >= 3:1 */
   --drop-line: #6B7FA8; /* dropzone edge at rest: >= 3:1 */
   --accent: #FFB43A;
-  --accent-ink: #221503;
   --on-accent: #221503;
   --accent-hover: #FFC262;
   --accent-active: #E8A223;
@@ -105,7 +104,7 @@ a:visited { color: var(--accent); }
 
 :focus-visible { outline: 2px solid #C9D6EA; outline-offset: 2px; }
 
-::selection { background: var(--accent); color: var(--accent-ink); }
+::selection { background: var(--accent); color: var(--on-accent); }
 
 input, textarea, select, button { font: inherit; }
 

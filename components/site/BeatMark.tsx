@@ -23,17 +23,17 @@ export function BeatMark({ size = 44, quiet = false, className }: { size?: numbe
   );
 }
 
-/** The live beat strip: four blocks whose inner bars pulse at `bpm`, the
- *  downbeat amber. Rendered only when the tool has a real tempo. */
-export function BeatStrip({ bpm, ariaLabel }: { bpm: number | null; ariaLabel: string }) {
+/** The live beat strip: blocks whose inner bars pulse at `bpm`, the
+ *  downbeat amber. `beats` follows the visitor's meter choice (4/4 or 3/4).
+ *  Rendered only when the tool has a real tempo. */
+export function BeatStrip({ bpm, live = true, ariaLabel, beats = 4 }: { bpm: number | null; live?: boolean; ariaLabel: string; beats?: 3 | 4 }) {
   if (!bpm) return null;
   const beat = (60 / bpm).toFixed(3);
   return (
-    <div className="beat-strip is-live" role="img" aria-label={ariaLabel} style={{ ["--beat" as string]: `${beat}s` }}>
-      <span className="beat down"><i /></span>
-      <span className="beat"><i /></span>
-      <span className="beat"><i /></span>
-      <span className="beat"><i /></span>
+    <div className={`beat-strip${live ? " is-live" : ""}`} role="img" aria-label={ariaLabel} data-beats={beats} style={{ ["--beat" as string]: `${beat}s` }}>
+      {Array.from({ length: beats }, (_, index) => (
+        <span key={index} className={`beat${index === 0 ? " down" : ""}`}><i /></span>
+      ))}
     </div>
   );
 }

@@ -19,6 +19,12 @@
 // and audio worklets). A missing manifest or an unmapped route fails open: no
 // script-src is sent for that response, with a console note so the gap is
 // observable.
+// The site's own API lives in this file (see handleApiRequest near the
+// bottom). Sign-in and payments mount the platform kit first; the contact
+// form and the page kit's events path are the site's own.
+import { handleShipsiteAuth } from "./lib/shipsite-auth.mjs";
+import { handleShipsiteRelay } from "./lib/shipsite-relay.mjs";
+
 const cspManifestCache = new WeakMap();
 
 // The site's analytics report through its own Content-Security-Policy. A
@@ -196,12 +202,260 @@ async function retainedStyle(request, response, env, ctx) {
   return response;
 }
 
+// ---------- The site's own API (declared by the plan's backend contract) ----------
+// Free-first: the tools run in the visitor's browser and never call this
+// Worker. These paths answer the platform's "not set up" states until the
+// owner adds sign-in and payment keys, store contact messages in D1, and
+// accept the page kit's event aggregates. A route a visitor could open
+// answers with a human page, never raw JSON.
+
+const PAY_KEYS = ["PAYMENT_SECRET_KEY", "PAYMENT_LIVE_SECRET_KEY", "PAYMENT_API_KEY"];
+
+function payKeysBound(env) {
+  return PAY_KEYS.some((name) => typeof env?.[name] === "string" && env[name].length >= 20);
+}
+
+function wantsHtml(request) {
+  return (request.headers.get("accept") ?? "").includes("text/html");
+}
+
+function apiJson(body, status = 200, extra = {}) {
+  return new Response(JSON.stringify(body), {
+    status,
+    headers: {
+      "Content-Type": "application/json; charset=utf-8",
+      "Cache-Control": "no-store",
+      "X-Content-Type-Options": "nosniff",
+      "Strict-Transport-Security": "max-age=31536000; includeSubDomains; preload",
+      ...extra,
+    },
+  });
+}
+
+function humanPage(env, { status = 503, title, lead, note }) {
+  const preview = env?.SHIPSITE_ENVIRONMENT === "preview";
+  const html = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">${preview ? '<meta name="robots" content="noindex, nofollow">' : ""}<title>${title} – Free BPM Finder Online</title><style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#101826;color:#e8edf5;font:16px/1.6 system-ui,-apple-system,'Segoe UI',sans-serif}main{max-width:34rem;padding:3rem 2rem}mark{background:none;color:#ffb43a}h1{font-size:1.6rem;line-height:1.25;margin:.5rem 0 .75rem}p{margin:.5rem 0;color:#b7c2d4}a{color:#ffb43a;font-weight:600}small{color:#8a97ab;display:block;margin-top:1.5rem}</style></head><body><main><mark>&#9679;</mark><h1>${title}</h1><p>${lead}</p><p><a href="/pricing/">See the plans</a> &middot; <a href="/">Back to the BPM finder</a></p>${note ? `<small>${note}</small>` : ""}</main></body></html>`;
+  return new Response(html, {
+    status,
+    headers: {
+      "Content-Type": "text/html; charset=utf-8",
+      "Cache-Control": "no-store",
+      "X-Content-Type-Options": "nosniff",
+      "Strict-Transport-Security": "max-age=31536000; includeSubDomains; preload",
+      "Referrer-Policy": "no-referrer",
+      ...(preview ? { "X-Robots-Tag": "noindex, nofollow" } : {}),
+    },
+  });
+}
+
+// The pricing contract's tiers, verbatim in number: free browser analysis,
+// Pro at $5.99/month, the same Pro billed yearly at $39 ($3.25 a month).
+const PLAN_CATALOG = {
+  free: {
+    id: "free",
+    name: "Free",
+    price_usd: 0,
+    period: "month",
+    limits: { files_per_run: 1, batch_runs_per_day: 0, csv_exports_per_day: null, runs_in_browser: true, cloud_precision: false, priority_queue: false },
+    features: [
+      "Unlimited single-song BPM, key and Camelot detection, free",
+      "Half/double tempo, 4/4 vs 3/4 and honest low-confidence warnings",
+      "Runs in your browser — files never leave your device",
+    ],
+  },
+  pro: {
+    id: "pro",
+    name: "Pro",
+    price_usd: 5.99,
+    period: "month",
+    limits: { files_per_run: 100, batch_runs_per_day: 50, csv_exports_per_day: 200, runs_in_browser: true, cloud_precision: true, priority_queue: true },
+    features: [
+      "Analyze a whole folder of up to 100 files per run",
+      "Up to 50 batch runs and 200 CSV exports a day",
+      "High-precision cloud re-check for tricky tracks",
+    ],
+  },
+  "pro-yearly": {
+    id: "pro-yearly",
+    name: "Pro",
+    price_usd: 39,
+    period: "year",
+    equivalent_monthly_usd: 3.25,
+    limits: { files_per_run: 100, batch_runs_per_day: 50, csv_exports_per_day: 200, runs_in_browser: true, cloud_precision: true, priority_queue: true },
+    features: [
+      "Everything in Pro monthly",
+      "One yearly payment of $39 — $3.25 a month equivalent",
+      "Save 45% against paying monthly",
+    ],
+  },
+};
+
+function payStatus(env) {
+  const bound = payKeysBound(env);
+  const live = PAY_KEYS.some((name) => String(env?.[name] ?? "").startsWith("sk_live_"));
+  return apiJson({
+    keysBound: bound,
+    mode: bound ? (live ? "live" : "test") : env?.SHIPSITE_ENVIRONMENT === "production" ? "live" : "test",
+    project: typeof env?.SHIPSITE_PROJECT_ID === "string" ? env.SHIPSITE_PROJECT_ID : null,
+    products: {},
+  });
+}
+
+function payPlan(env, url) {
+  const sessionId = url.searchParams.get("session_id");
+  if (sessionId) {
+    // Orders exist only after the owner connects payments. An unknown
+    // session stays honestly pending; nothing is granted from a query
+    // string alone.
+    return apiJson({ status: "pending", plan: null, paid: false });
+  }
+  return apiJson({
+    paid: false,
+    plan: null,
+    limits: PLAN_CATALOG.free.limits,
+    used: {},
+    plans: PLAN_CATALOG,
+    selling: payKeysBound(env),
+    keysBound: payKeysBound(env),
+  });
+}
+
+function payNotConfigured(request, env, path) {
+  const pages = {
+    "/api/pay/checkout": { status: 503, title: "Checkout isn't open yet", lead: "Paid plans aren't on sale yet, so there is nothing to check out. Nothing was charged.", note: "When the owner switches payments on, this page becomes the checkout. The tools stay free." },
+    "/api/pay/return": { status: 503, title: "No payment was taken", lead: "This page is where checkout returns to after a purchase. Paid plans aren't on sale yet, so no payment happened here.", note: "The tools stay free and run in your browser." },
+    "/api/pay/portal": { status: 503, title: "The billing portal isn't open yet", lead: "Subscriptions aren't on sale yet, so there is no billing portal to manage.", note: "When subscriptions start, this page opens the billing portal for signed-in buyers." },
+  };
+  const page = pages[path] ?? { status: 503, title: "Payments aren't set up yet", lead: "Paid plans aren't on sale yet.", note: "" };
+  if (wantsHtml(request)) return humanPage(env, page);
+  return apiJson({ error: "payments_not_configured" }, 503);
+}
+
+async function payWebhook(request, env) {
+  // No payment keys exist yet, so no provider event can be verified or
+  // granted. Acknowledge without side effects.
+  try { await request.text(); } catch {}
+  return apiJson({ error: "payments_not_configured" }, 400);
+}
+
+async function authFallback(request, env, path) {
+  if (path === "/api/auth/config") {
+    // The platform's bridge secrets aren't bound, so sign-in is genuinely
+    // not connected: the plan shows as coming soon.
+    return apiJson({ sign_in_ready: false, provider: "google", reason: "auth_not_configured" });
+  }
+  if (path === "/api/auth/me") return apiJson({ signed_in: false, plan: null });
+  if (path === "/api/auth/logout") return apiJson({ ok: true, signed_in: false });
+  if (path === "/api/auth/google/start") {
+    if (wantsHtml(request)) return humanPage(env, { status: 503, title: "Sign-in isn't connected yet", lead: "This site runs free-first, so you don't need an account to find a song's BPM.", note: "Sign-in arrives when the owner connects Google sign-in." });
+    return apiJson({ error: "auth_not_configured" }, 503);
+  }
+  if (path === "/api/auth/google/callback") return apiJson({ error: "auth_not_configured" }, 400);
+  return apiJson({ error: "not_found" }, 404);
+}
+
+async function sha256Hex(text) {
+  const digest = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(text));
+  return [...new Uint8Array(digest)].map((byte) => byte.toString(16).padStart(2, "0")).join("");
+}
+
+async function contactPost(request, env) {
+  if (!env.DB) return apiJson({ error: "storage_unavailable" }, 503);
+  let payload = null;
+  try { payload = await request.json(); } catch {}
+  const message = String(payload?.message ?? "").trim();
+  const email = String(payload?.email ?? "").trim();
+  const path = String(payload?.path ?? "/contact/").slice(0, 300);
+  if (!message || !email) return apiJson({ error: "missing_fields", detail: "A message and a reply email are both required." }, 400);
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || email.length > 200) return apiJson({ error: "invalid_email", detail: "That email address doesn't look valid." }, 400);
+  if (message.length > 5000) return apiJson({ error: "too_long", detail: "Please keep the message under 5000 characters." }, 400);
+  const ipHash = await sha256Hex(`${request.headers.get("cf-connecting-ip") ?? "unknown"}|free-bpm-finder-online`);
+  const hourBucket = Math.floor(Date.now() / 3600000);
+  let count = 0;
+  try {
+    const row = await env.DB
+      .prepare("INSERT INTO shipsite_contact_rate (ip_hash, hour_bucket, count) VALUES (?, ?, 1) ON CONFLICT (ip_hash, hour_bucket) DO UPDATE SET count = count + 1 RETURNING count")
+      .bind(ipHash, hourBucket)
+      .first();
+    count = Number(row?.count ?? 1);
+  } catch (error) {
+    console.error("contact_rate_error", error?.message ?? error);
+    return apiJson({ error: "storage_unavailable" }, 503);
+  }
+  if (count > 12) {
+    return apiJson({ error: "rate_limited", detail: "Too many messages in this hour — please try again later." }, 429, { "Retry-After": "3600" });
+  }
+  await env.DB
+    .prepare("INSERT INTO shipsite_contact_messages (email, message, path, ip_hash, created_at) VALUES (?, ?, ?, ?, ?)")
+    .bind(email, message.slice(0, 5000), path, ipHash, Date.now())
+    .run();
+  return apiJson({ ok: true, stored: true });
+}
+
+async function eventsPost(request) {
+  // Aggregate mode: the page kit's task and funnel events are accepted and
+  // dropped. No analytics route or storage exists until the owner connects
+  // one, and nothing here retains sid or attempt ids.
+  try { await request.text(); } catch {}
+  return new Response(null, { status: 204, headers: { "Cache-Control": "no-store", "X-Content-Type-Options": "nosniff" } });
+}
+
+async function handleApiRequest(request, env, ctx) {
+  let url;
+  try { url = new URL(request.url); } catch { return null; }
+  const path = url.pathname.replace(/\/+$/, "") || "/";
+  if (!path.startsWith("/api/")) return null;
+  try {
+    if (path.startsWith("/api/auth/")) {
+      const auth = await handleShipsiteAuth(request, env);
+      if (auth) return auth;
+      return authFallback(request, env, path);
+    }
+    if (path === "/api/pay/relay") {
+      const relay = await handleShipsiteRelay(request, env, { projectId: env?.SHIPSITE_PROJECT_ID, host: url.hostname });
+      if (relay) return relay;
+      return apiJson({ error: "relay_unconfigured" }, 503);
+    }
+    if (path === "/api/pay/status") return payStatus(env);
+    if (path === "/api/pay/plan") return payPlan(env, url);
+    if (path === "/api/pay/webhook") {
+      if (request.method !== "POST") {
+        if (wantsHtml(request)) return humanPage(env, { status: 405, title: "Nothing to see here", lead: "This address receives payment notifications from our payment provider, not visitors.", note: "" });
+        return apiJson({ error: "method_not_allowed" }, 405, { Allow: "POST" });
+      }
+      return payWebhook(request, env);
+    }
+    if (path === "/api/pay/checkout" || path === "/api/pay/return" || path === "/api/pay/portal") {
+      return payNotConfigured(request, env, path);
+    }
+    if (path === "/api/_site/contact") {
+      if (request.method !== "POST") {
+        if (wantsHtml(request)) return humanPage(env, { status: 405, title: "Nothing to see here", lead: "This address receives the site's contact form, not visitors.", note: "The contact form itself lives on the contact page." });
+        return apiJson({ error: "method_not_allowed" }, 405, { Allow: "POST" });
+      }
+      return contactPost(request, env);
+    }
+    if (path === "/api/_site/events") {
+      if (request.method !== "POST") return apiJson({ error: "method_not_allowed" }, 405, { Allow: "POST" });
+      return eventsPost(request);
+    }
+    if (wantsHtml(request)) return humanPage(env, { status: 404, title: "Page not found", lead: "There's no page at this address.", note: "" });
+    return apiJson({ error: "not_found" }, 404);
+  } catch (error) {
+    console.error("api_error", path, error?.message ?? error);
+    return apiJson({ error: "internal_error" }, 500);
+  }
+}
+
 export default {
   async fetch(request, env, ctx) {
+    const noindexPreview = env.SHIPSITE_ENVIRONMENT === "preview" ? { "X-Robots-Tag": "noindex, nofollow" } : {};
     const secureUrl = httpsRedirectFor(request.url);
-    if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
+    if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600", ...noindexPreview } });
     const canonical = publicHostRedirect(request, env);
-    if (canonical) return Response.redirect(canonical, 308);
+    if (canonical) return new Response(null, { status: 308, headers: { Location: canonical, ...noindexPreview } });
+    const api = await handleApiRequest(request, env, ctx);
+    if (api) return api;
     const response = await retainedStyle(request, await env.ASSETS.fetch(request), env, ctx);
     const headers = new Headers(response.headers);
     const cacheControl = cacheControlFor(new URL(request.url).pathname, response.status);
@@ -215,6 +469,7 @@ export default {
     // names an honest type and the 404 stays diagnosable as a 404.
     if (!headers.has("Content-Type")) headers.set("Content-Type", "text/plain; charset=utf-8");
     const preview = env.SHIPSITE_ENVIRONMENT === "preview";
+    if (preview) headers.set("X-Robots-Tag", "noindex, nofollow");
     headers.set("Content-Security-Policy", `base-uri 'self'; object-src 'none'; frame-src 'self' https://www.youtube-nocookie.com; frame-ancestors ${preview ? "https://shipsite.ai https://www.shipsite.ai" : "'none'"}; form-action 'self' https://accounts.google.com https://connect.stripe.com`);
     headers.set("Strict-Transport-Security", "max-age=31536000; includeSubDomains; preload");
     headers.set("X-Content-Type-Options", "nosniff");
