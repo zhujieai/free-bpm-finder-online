@@ -12,18 +12,12 @@
     {
       "label": "Get Pro monthly",
       "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "pro",
-      "provider": "stripe"
+      "primary": false
     },
     {
       "label": "Get Pro yearly",
       "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "pro-yearly",
-      "provider": "stripe"
+      "primary": false
     }
   ],
   "sections": [
