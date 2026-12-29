@@ -1,0 +1,116 @@
+@import "tailwindcss";
+@import "./frame-theme.css";
+
+/* Free BPM Finder Online — "Studio Slate Amber".
+   The ground is deep slate blue (#101826); the only accent is VU-meter amber
+   (#FFB43A); text is Karla; headings and numerals are Big Shoulders Display.
+   The signature is the four-beat bar with its amber downbeat — it is the logo,
+   the drop well's mark and the beat strip on the result card. Surfaces
+   separate by tone steps, never hairline rules. */
+
+:root {
+  /* palette */
+  --background: #101826;
+  --surface: #1A2434;
+  --surface-alt: #22304A;
+  --surface-deep: #16202E;
+  --text: #E8EDF6;
+  --text-muted: #9FB0CC;
+  --text-quiet: #9FB0CC;
+  --line: #2E3D5C;
+  --line-quiet: #243145;
+  --control-line: #5F7398; /* control edges on surface: >= 3:1 */
+  --drop-line: #6B7FA8; /* dropzone edge at rest: >= 3:1 */
+  --accent: #FFB43A;
+  --accent-ink: #221503;
+  --on-accent: #221503;
+  --accent-hover: #FFC262;
+  --accent-active: #E8A223;
+  --accent-soft: #233046;
+  --accent-line: #5A4A22;
+  --secondary: #22304A;
+  --secondary-ink: #E8EDF6;
+  --secondary-soft: #1A2434;
+  --secondary-line: #5F7398;
+  --ok: #5ED09E;
+  --ok-ink: #0B2A1D;
+  --ok-soft: #16302A;
+  --ok-line: #2A5A47;
+  --warn: #FFB43A;
+  --warn-ink: #2A1D03;
+  --warn-soft: #2E2A18;
+  --warn-line: #5A4A22;
+  --bad: #F28080;
+  --bad-ink: #2A0F0F;
+  --bad-soft: #2E1A1A;
+  --bad-line: #5A2E2E;
+
+  /* shape + motion */
+  --radius: 12px;
+  --radius-control: 8px;
+  --beat-ease: cubic-bezier(0.2, 0.7, 0.3, 1);
+
+  /* type scale (body 17px) */
+  --step--1: 0.882rem;
+  --step-0: 1rem;
+  --step-1: 1.18rem;
+  --step-2: 1.41rem;
+  --step-3: 1.7rem;
+  --step-4: 2.125rem;
+  --step-5: 2.6rem;
+}
+
+html {
+  font-size: 17px;
+  scroll-behavior: smooth;
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--text);
+  font-family: "Karla", "Segoe UI", system-ui, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+h1, h2, h3, h4 {
+  font-family: "Big Shoulders Display", "Karla", sans-serif;
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: 0.005em;
+  color: var(--text);
+}
+h1 { font-size: clamp(30px, 4.4vw, 52px); }
+h2 { font-size: clamp(26px, 3vw, 34px); }
+h3 { font-size: 1.5rem; }
+h4 { font-size: 1.18rem; }
+
+p { margin-block: 0 1em; }
+p:last-child { margin-block-end: 0; }
+
+a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
+}
+a:hover { color: var(--accent-hover); }
+a:visited { color: var(--accent); }
+
+:focus-visible { outline: 2px solid #C9D6EA; outline-offset: 2px; }
+
+::selection { background: var(--accent); color: var(--accent-ink); }
+
+input, textarea, select, button { font: inherit; }
+
+/* numerals read as a mixer readout */
+.ss-numerals {
+  font-family: "Big Shoulders Display", "Karla", sans-serif;
+  font-variant-numeric: tabular-nums lining-nums;
+}

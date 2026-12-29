@@ -1,0 +1,44 @@
+{
+  "title": "Privacy Policy – Free BPM Finder Online",
+  "description": "Free BPM Finder Online analyzes audio in your browser and never uploads your files. Read what the site keeps, what payments involve and how to reach us.",
+  "h1": "Privacy Policy",
+  "heroText": "Short version: your music never leaves your device. This page says what the site does and does not keep, and how to reach us if you want something removed.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "what-we-process",
+      "title": "What the tool processes",
+      "body": "When you drop a file, the analysis runs entirely in your own browser. The file is not uploaded to any server of ours, and your tapped beats stay on your device too. Exported CSV files are created by your browser from your own results."
+    },
+    {
+      "id": "what-we-keep",
+      "title": "What we keep",
+      "body": "The tool itself stores nothing on our side. If you buy Pro, our payment provider handles the charge and receives only what billing requires. If you write to us through the [contact form](/contact/), we keep your message long enough to answer it."
+    },
+    {
+      "id": "your-files",
+      "title": "Your Files",
+      "body": "Files processed in the cloud are used for that job only and deleted as soon as it finishes. Processing that runs in your browser — the free path this tool uses today — never uploads anything at all: your file is decoded and analyzed on your own device, and the result stays in the page. If you later buy a plan whose batch analysis runs in the cloud, the files you send for that job are used for that job only and deleted as soon as the job finishes; we do not keep copies or train on them."
+    },
+    {
+      "id": "your-choices",
+      "title": "Your choices",
+      "body": "Ask us anything through the [contact form](/contact/): a question about this policy, a request to delete a message you sent, or a billing request on a Pro plan. We answer from the form, and we do not add you to any mailing list for writing in."
+    },
+    {
+      "id": "changes",
+      "title": "Changes",
+      "body": "If what we do changes, this page changes with it and carries the date of the latest revision. The tool's core promise — analysis on your device, files never uploaded — is not something a future revision can quietly withdraw; you would see it in the tool first."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Privacy Policy",
+    "description": "What Free BPM Finder Online processes, keeps and does not keep.",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Free BPM Finder Online"
+    }
+  }
+}

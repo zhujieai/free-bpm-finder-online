@@ -1,0 +1,49 @@
+{
+ "collection": "genres",
+ "observedAt": "2026-12-29T15:55:06.751Z",
+ "recordCount": 6,
+ "records": [
+  {
+   "name": "Remove Ads",
+   "fields": {
+    "free": "-"
+   },
+   "sourceUrl": "https://tunebat.com/Analyzer"
+  },
+  {
+   "name": "Enhanced Accuracy",
+   "fields": {
+    "free": "-"
+   },
+   "sourceUrl": "https://tunebat.com/Analyzer"
+  },
+  {
+   "name": "Energy Detection",
+   "fields": {
+    "free": "-"
+   },
+   "sourceUrl": "https://tunebat.com/Analyzer"
+  },
+  {
+   "name": "Danceability Detection",
+   "fields": {
+    "free": "-"
+   },
+   "sourceUrl": "https://tunebat.com/Analyzer"
+  },
+  {
+   "name": "Happiness Detection",
+   "fields": {
+    "free": "-"
+   },
+   "sourceUrl": "https://tunebat.com/Analyzer"
+  },
+  {
+   "name": "Analysis Configuration",
+   "fields": {
+    "free": "-"
+   },
+   "sourceUrl": "https://tunebat.com/Analyzer"
+  }
+ ]
+}

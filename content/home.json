@@ -1,0 +1,160 @@
+{
+  "title": "Free BPM Finder Online – Find Any Song's BPM & Key Free",
+  "description": "Drop an audio file and get its BPM to one decimal, its key with Camelot code, a confidence note and half/double-time options. Runs in your browser, nothing uploads.",
+  "h1": "Free BPM Finder Online",
+  "heroText": "Drop in an audio or video file and get its tempo and musical key in seconds. This free BPM finder online reads your file directly in your browser and returns the BPM to one decimal, the key with its Camelot code, a confidence note, and half-time or double-time alternatives — the two numbers you need for beatmatching and planning a set. No account, no upload, and no stated cap on how many single files you check. Have no file handy? [Tap the tempo instead](/tap-tempo/).",
+  "ctas": [
+    {
+      "label": "Analyze a file",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Tap the tempo instead",
+      "href": "/tap-tempo/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-it-works",
+      "title": "How the BPM finder works",
+      "body": "The tool reads your file, not a database. Every step happens on your device, and the result appears on one result card.",
+      "steps": [
+        {
+          "title": "Drop the file",
+          "body": "Drag in an MP3, WAV, M4A, FLAC or most video files, or click to pick one from your device. Analysis starts the moment the file lands."
+        },
+        {
+          "title": "The tempo is estimated",
+          "body": "The tool decodes the audio and detects the beat pattern, returning the tempo in beats per minute to one decimal — for example 124.8 BPM."
+        },
+        {
+          "title": "The key comes with it",
+          "body": "Key detection runs in the same pass. You see the key in plain notation (for example F# minor) plus its Camelot code, so you can pair tracks by the camelot wheel without converting anything."
+        },
+        {
+          "title": "Read the result card",
+          "body": "One card per file: BPM, key and Camelot code, a confidence note, and the half-time and double-time readings — the same tempo at half or twice the speed, which many songs genuinely sit at."
+        }
+      ]
+    },
+    {
+      "id": "accuracy",
+      "title": "How accurate is it, and why half or double time?",
+      "body": "A tempo estimate is a reading with context, not a verdict. The result card gives you that context so you can decide in seconds.",
+      "items": [
+        {
+          "title": "A confidence note, not a boast",
+          "body": "Every result carries a plain-language confidence note. When the beat pattern is steady you can trust the number for beatmatching; when it is vague, the card says so."
+        },
+        {
+          "title": "Half time and double time",
+          "body": "Algorithms sometimes lock onto every second beat, or every second one too many. The card shows all three readings side by side, so a 174 BPM drum-and-bass track never comes back as a 87 BPM ballad without you knowing."
+        },
+        {
+          "title": "Songs without a single tempo",
+          "body": "Live recordings, intros that speed up and tracks built from halftime sections do not have one true BPM. The confidence note flags these; tap the tempo yourself for a human reading."
+        },
+        {
+          "title": "No mode behind a paywall",
+          "body": "Some analyzers reserve their high-accuracy mode for paying subscribers — [Tunebat's analyzer](https://tunebat.com/Analyzer), as of 29 Dec 2026, gates it behind Pro. Here the same detection runs for every visitor, free, on every file."
+        }
+      ]
+    },
+    {
+      "id": "privacy",
+      "title": "Your file never leaves your device",
+      "body": "The analysis runs entirely in your browser. Your audio is not uploaded to a server, not queued, and not stored anywhere — close the tab and nothing remains. That is why there is no sign-up and no wait in a processing queue: your own device does the work. It is also why the tool costs nothing to run, which is what keeps single-file analysis free with no stated cap. VocalRemover's key and BPM finder works the same [serverless way](https://vocalremover.org/key-bpm-finder), so this is a proven approach, as of 29 Dec 2026, not a compromise. The fine print lives in the [privacy policy](/privacy/)."
+    },
+    {
+      "id": "faq",
+      "title": "Frequently asked questions",
+      "body": "Short answers to what visitors ask most about finding tempo and key — how to read the result card, why a song can show two BPMs, and where batch work fits in."
+    }
+  ],
+  "faq": [
+    {
+      "question": "How do I find the BPM of a song?",
+      "answer": "Drop the audio file into the tool at the top of this page. It decodes the file in your browser, estimates the tempo, and shows the BPM to one decimal on a result card within seconds. For a song playing out loud that you have no file for, use the tap tempo tool and tap along with the beat instead."
+    },
+    {
+      "question": "Why does it show half or double the BPM I expected?",
+      "answer": "Tempo detection can lock onto every second beat, or count beats that are actually pairs. A 174 BPM track can read as 87, and both are technically correct readings of the same pulse. The result card shows the half-time and double-time alternatives next to the main estimate, so you can pick the one that matches what you hear."
+    },
+    {
+      "question": "Is my song uploaded to a server?",
+      "answer": "No. The file is decoded and analyzed inside your own browser, and nothing is sent over the network. That is also why there is no processing queue and no account: the work happens on your device, and the file is gone from memory the moment you close or refresh the tab."
+    },
+    {
+      "question": "Which files can it analyze?",
+      "answer": "Common audio formats work: MP3, WAV, M4A, FLAC, OGG, plus most audio and video files your browser can decode. The reading comes from the audio itself, so a video file returns the same BPM as its extracted soundtrack would."
+    },
+    {
+      "question": "Is the BPM finder free?",
+      "answer": "Single-file analysis is free, with no stated cap — no account and no daily limit. What costs money is batch work: the [Pro plans](/pricing/) analyze a whole folder of up to 100 files per run and export the results as a CSV, for DJs preparing a full set list or a whole library."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Free BPM Finder Online",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "Any",
+        "description": "Browser-based tool that estimates the BPM and musical key of any audio or video file locally, with Camelot codes, confidence notes and half/double-time alternatives.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How do I find the BPM of a song?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Drop the audio file into the tool. It decodes the file in your browser, estimates the tempo, and shows the BPM to one decimal on a result card within seconds."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why does it show half or double the BPM I expected?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Tempo detection can lock onto every second beat. The result card shows the half-time and double-time alternatives next to the main estimate."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is my song uploaded to a server?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The file is decoded and analyzed inside your own browser, and nothing is sent over the network."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which files can it analyze?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "MP3, WAV, M4A, FLAC, OGG and most audio and video files your browser can decode."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is the BPM finder free?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Single-file analysis is free, with no stated cap. Pro plans add batch analysis of up to 100 files per run and CSV export."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

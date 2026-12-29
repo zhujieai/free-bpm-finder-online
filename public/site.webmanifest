@@ -1,0 +1,16 @@
+{
+  "name": "Free BPM Finder Online",
+  "short_name": "Free BPM Finder Online",
+  "description": "Find the BPM and musical key of any song free in your browser. Drop a file and get tempo, key and Camelot code in seconds — no upload, no sign-up.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#101826",
+  "theme_color": "#101826",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "title": "Refunds and Cancellation – Free BPM Finder Online",
+  "description": "How to cancel a Pro subscription on Free BPM Finder Online and how to ask for a refund.",
+  "h1": "Refunds and cancellation",
+  "heroText": "",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "cancel-anytime",
+      "title": "Cancel any time",
+      "body": "Pro costs $5.99 a month or $39 a year and renews until cancelled. Cancelling stops the next charge and keeps your Pro features until the end of the period you already paid for. The free tools, including tap tempo and the file analyzer, stay free either way."
+    },
+    {
+      "id": "how-to-request",
+      "title": "How to ask for a refund",
+      "body": "Send a message through the contact form within 14 days of a charge and include the email address you paid with, the date and the amount. We answer within a few business days and return the full amount to the same payment method. Requests after 14 days are considered case by case, with a partial refund possible for a period you could not use."
+    },
+    {
+      "id": "when-refunds-not-given",
+      "title": "When a refund is not due",
+      "body": "A refund is not due for a result you disagree with after you had the chance to test the free tools first: the file analyzer and its tempo detection run free with no account, so you can check the tool's accuracy on your own tracks before paying. Repeated refunds on renewals are reviewed individually."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Refunds and Cancellation – Free BPM Finder Online"
+  }
+}

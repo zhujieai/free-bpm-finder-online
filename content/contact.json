@@ -1,0 +1,40 @@
+{
+  "title": "Contact – Free BPM Finder Online",
+  "description": "Write to the owner of Free BPM Finder Online about a wrong result, a missing feature, billing or your data.",
+  "h1": "Contact",
+  "heroText": "",
+  "ctas": [
+    {
+      "label": "Open the contact form",
+      "href": "/contact/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "write-to-us",
+      "title": "Write to us",
+      "body": "Free BPM Finder Online is an independent site run by its owner, and this form is the way to reach them. Whether you came here to find song bpm values or just to ask a question, every message is read and answered in order. There is no sign-in and no ticket system."
+    },
+    {
+      "id": "wrong-results",
+      "title": "A result that looks wrong",
+      "body": "The tools estimate tempo and key from the audio, and estimates can be off. If a BPM or key looks wrong, tell us the file type, the BPM and key the tool returned, and the value you expected. Because files never leave your device when you analyze them, we cannot receive your audio, so a clear description of the track and its values is what lets us reproduce and fix a problem."
+    },
+    {
+      "id": "features-and-billing",
+      "title": "Features, billing and your data",
+      "body": "Feature requests are welcome: say what you were trying to do and what the tool would need to do it. For a Pro billing question, include the date and amount of the charge. For a privacy or deletion request, say what data you mean; the site keeps no audio files, since tempo detection happens in your browser. Refund requests follow the steps on the refund page."
+    },
+    {
+      "id": "what-we-cannot-help",
+      "title": "What we cannot help with",
+      "body": "We cannot identify a song from a hummed melody, settle copyright or licensing questions, recover a file you lost before analyzing it, or give legal advice. The tap tempo and file tools also cannot process a track stored on a streaming service; you need a file you own."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Contact – Free BPM Finder Online"
+  }
+}

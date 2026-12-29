@@ -1,0 +1,1185 @@
+{
+  "title": "Free BPM Finder Online – Find Any Song's BPM & Key Free",
+  "description": "Find the BPM and musical key of any song free in your browser. Drop a file and get tempo, key and Camelot code in seconds — no upload, no sign-up.",
+  "brandName": "Free BPM Finder Online",
+  "domain": "free-bpm-finder-online.shipsite-preview.dev",
+  "language": "en",
+  "locales": [],
+  "routes": [
+  {
+    "path": "/",
+    "contentKey": "home",
+    "title": "Free BPM Finder Online – Find Any Song's BPM & Key Free",
+    "description": "Drop an audio file and get its BPM to one decimal, its key with Camelot code, a confidence note and half/double-time options. Runs in your browser, nothing uploads.",
+    "index": true,
+    "canonical": "/",
+    "navLabel": "BPM Finder",
+    "role": "home",
+    "routeArchetype": "home_tool",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "a5690c1a1b3e8084bafd53a701cc7d26733e975dc3fc99b88aa6c3f387b8c421",
+    "requiredStates": [
+      "empty",
+      "selected_or_uploaded",
+      "processing",
+      "success",
+      "validation_error",
+      "runtime_error",
+      "reset"
+    ],
+    "requiredActions": [
+      "select_or_upload",
+      "preview_source",
+      "start_or_confirm_processing",
+      "preview_result",
+      "download",
+      "replace_or_reset"
+    ],
+    "copyContractRef": "copy:a4644bbb807bed9036a6bbc199a3cd7185166c418b09e5e5da16b274f5069cff",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-29"
+  },
+  {
+    "path": "/tap-tempo/",
+    "contentKey": "tap-tempo",
+    "title": "Tap Tempo Online – Free BPM Tapper | Free BPM Finder Online",
+    "description": "Tap any key along with a beat and watch the live BPM settle to a steady average. A free tap tempo tool that runs in your browser — no account, nothing to install.",
+    "index": true,
+    "canonical": "/tap-tempo/",
+    "navLabel": "Tap Tempo",
+    "role": "tool",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/tap-tempo/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "5778d3da7ee1cef4f152ddb9d3e8498c0230e5a7dcb3a3f574532bbb384bb2ce",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:3c3cb1d4b0ceb6b02375dc33f4a8847bd4f0bd1b2bb9958356e5adf8d25347bc",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-29"
+  },
+  {
+    "path": "/pricing/",
+    "contentKey": "pricing",
+    "title": "Pricing – Free BPM Finder Online",
+    "description": "Free BPM Finder Online pricing: the browser tempo and key tool stays free, and Pro adds 100-file batches, 50 batch runs a day and 200 CSV exports a day.",
+    "index": true,
+    "canonical": "/pricing/",
+    "navLabel": "Pricing",
+    "role": "pricing",
+    "routeArchetype": "pricing",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/pricing/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "b0af3f6fea37ba33c99d305fa5c4e63d15cfb7db377f1576dd3bde0e050a418c",
+    "requiredStates": [
+      "plans_ready",
+      "checkout_unavailable_or_removed"
+    ],
+    "requiredActions": [
+      "inspect_plan_limits",
+      "select_plan_or_contact"
+    ],
+    "copyContractRef": "copy:f5f7abd4b19db9d7721e50a71cef6cf4524ada75c38705a5710a523e12938d02",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-29"
+  },
+  {
+    "path": "/bpm-finder-comparison/",
+    "contentKey": "bpm-finder-comparison",
+    "title": "Best BPM Finder Online – Honest Comparison | Free BPM Finder Online",
+    "description": "An honest comparison of Tunebat, SongBPM, vocalremover.org, beatsperminuteonline and Free BPM Finder Online on tempo, key, privacy and price.",
+    "index": false,
+    "canonical": "/bpm-finder-comparison/",
+    "navLabel": "Comparison",
+    "role": "compare",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/bpm-finder-comparison/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "e1fa41e83b9756f3b6e2a0f8e5046bf5fa713d4d92587f437516a47adbe10ed2",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:3c6f6240a2e4ede290de01b0fa44e13d3fe4304dd3c69940a417ba6e7c278470",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-29"
+  },
+  {
+    "path": "/privacy/",
+    "contentKey": "privacy",
+    "title": "Privacy Policy – Free BPM Finder Online",
+    "description": "Free BPM Finder Online analyzes audio in your browser and never uploads your files. Read what the site keeps, what payments involve and how to reach us.",
+    "index": true,
+    "canonical": "/privacy/",
+    "navLabel": "Privacy",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": null,
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": null,
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:b52437e5c0ebe0686a635f7c12f4575c99deaf1002ae29dc28b14cf3469cc1a7",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-29"
+  },
+  {
+    "path": "/terms/",
+    "contentKey": "terms",
+    "title": "Terms of Service – Free BPM Finder Online",
+    "description": "The terms that govern your use of Free BPM Finder Online, its tools and its Pro subscription.",
+    "index": true,
+    "canonical": "/terms/",
+    "navLabel": "Terms",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": null,
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": null,
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:67f49e13203954b5dd46d968aead6afc95d1f03f0d75567fb97a7c2a2115767b",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-29"
+  },
+  {
+    "path": "/contact/",
+    "contentKey": "contact",
+    "title": "Contact – Free BPM Finder Online",
+    "description": "Write to the owner of Free BPM Finder Online about a wrong result, a missing feature, billing or your data.",
+    "index": true,
+    "canonical": "/contact/",
+    "navLabel": "Contact",
+    "role": "contact",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/contact/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "b3be6cc567cacbc4a0c4d35f9c261b551d688c44b4032b6bb0d14be6e23ebe85",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:7c077fd733018a025b1750250b311d3fe0667d4d6a4462a96f3707daf88c8b96",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-29"
+  },
+  {
+    "path": "/cookies/",
+    "contentKey": "cookies",
+    "title": "Cookies – Free BPM Finder Online",
+    "description": "How Free BPM Finder Online uses cookies and what stays on your device when you use the tools.",
+    "index": false,
+    "canonical": "/cookies/",
+    "navLabel": "Cookies – Free BPM Finder Online",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": null,
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": null,
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:975f7049485ef83898d3c6bb66e53e26fc07c40357b62b929a9c8612ae422eef",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-29"
+  },
+  {
+    "path": "/refund/",
+    "contentKey": "refund",
+    "title": "Refunds and Cancellation – Free BPM Finder Online",
+    "description": "How to cancel a Pro subscription on Free BPM Finder Online and how to ask for a refund.",
+    "index": true,
+    "canonical": "/refund/",
+    "navLabel": "Refunds and Cancellation – Free BPM Finder Online",
+    "routeArchetype": "legal",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": null,
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": null,
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:47cd058ae5d512987bff31bd2722486418af1fa708956c0d432f105c6a9282bb",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-29"
+  }
+],
+  "nav": [
+  {
+    "label": "BPM Finder",
+    "href": "/"
+  },
+  {
+    "label": "Pricing",
+    "href": "/pricing/"
+  }
+],
+  "navGroups": [
+  {
+    "label": "Guides",
+    "items": [
+      {
+        "label": "Comparison",
+        "href": "/bpm-finder-comparison/"
+      },
+      {
+        "label": "Tap Tempo",
+        "href": "/tap-tempo/"
+      }
+    ]
+  }
+],
+  "navMore": [],
+  "design": {
+  "background": "#101826",
+  "surface": "#1a2434",
+  "text": "#e8edf6",
+  "accent": "#ffb43a",
+  "font": "system-ui, sans-serif"
+},
+  "visual": {
+  "layoutArchetype": "single working panel centred on a dark ground, reading secti",
+  "navigationModel": "header with brand left and four grouped links; everything el",
+  "heroComposition": "one compact h1 line reading as the tool's title, then the fu",
+  "radiusFamily": "controls 6px, tool panel 10px, no pills",
+  "buttonGeometry": "flat solid rectangles, 6px radius; the primary is the only a",
+  "surfaceTreatment": "panels are surface tone steps above the page ground, no shad",
+  "backgroundTexture": "none: a clean deep slate-blue ground; the beat strip is the",
+  "dataDisplay": "results as big tabular numerals with small sentence-case lab",
+  "iconLanguage": "1.5px rounded-stroke line icons in slate blue, only for uplo",
+  "sectionSequence": [
+    "tool",
+    "short-answer",
+    "how-it-works",
+    "accuracy",
+    "privacy-aside",
+    "faq",
+    "back-to-tool-closing"
+  ],
+  "density": "comfortable",
+  "motion": "subtle",
+  "motionMotifs": [
+    "the beat strip pulses at the detected BPM only while a resul",
+    "result numerals rise in on arrival with a short transform",
+    "the drop well's amber edge deepens on dragover"
+  ],
+  "typeScale": 1.35,
+  "headingWeight": 700,
+  "headingCase": "none",
+  "contentMeasure": 68,
+  "maxWidth": 1080,
+  "colors": {
+    "background": "#101826",
+    "surface": "#1a2434",
+    "text": "#e8edf6",
+    "accent": "#ffb43a",
+    "secondary": "#a9b7cc",
+    "gradient": {
+      "angle": 195,
+      "from": "#2d2b28",
+      "to": "#58472c"
+    },
+    "font": "'Karla', 'Segoe UI', sans-serif",
+    "headingFont": "'Big Shoulders Display', 'Arial Narrow', 'Helvetica Neue', sans-serif"
+  },
+  "variantDefaults": {
+    "hero": "one compact condensed-grotesque line, the tool's title, noth",
+    "tool": "one dark panel with a visible edge; drop well left, big-nume"
+  },
+  "aestheticDirection": "studio slate amber",
+  "customDialect": {
+    "space": {
+      "related": 1,
+      "group": 1.15,
+      "section": 1.2
+    },
+    "headingTracking": "-0.01em",
+    "displayFloorBoost": 1.15,
+    "textureOpacity": 0,
+    "motion": {
+      "duration": 0.8,
+      "distance": 1,
+      "ease": "cubic-bezier(0.3,0,0.2,1)"
+    }
+  },
+  "firstScreenBrief": "",
+  "brandVoice": {
+    "headline": "One file in, one honest tempo out.",
+    "lede": "Drop any audio or video file and get its BPM, key and Camelot code in seconds — nothing uploads."
+  },
+  "signatureObject": "",
+  "subjectInventory": []
+},
+  "composition": {
+  "root": {
+    "type": "shell",
+    "children": [
+      {
+        "type": "nav"
+      },
+      {
+        "type": "hero",
+        "variant": "one compact line reading as the tool's title, nothing above",
+        "emphasis": "lead"
+      },
+      {
+        "type": "tool",
+        "variant": "one dark panel: drop well left, big-numeral result side righ",
+        "capability": "bpm-finder"
+      },
+      {
+        "type": "prose",
+        "variant": "one-line short answer under the tool",
+        "emphasis": "quiet"
+      },
+      {
+        "type": "row",
+        "children": [
+          {
+            "type": "group",
+            "span": 8,
+            "children": [
+              {
+                "type": "prose",
+                "source": "how-it-works"
+              },
+              {
+                "type": "prose",
+                "source": "accuracy"
+              }
+            ]
+          },
+          {
+            "type": "aside",
+            "span": 4,
+            "sticky": true,
+            "collapse": "stack",
+            "children": [
+              {
+                "type": "prose",
+                "source": "privacy"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "faq",
+        "source": "faq"
+      },
+      {
+        "type": "actions",
+        "variant": "closing band whose one action says the tool's own verb and l",
+        "motion": "none"
+      },
+      {
+        "type": "footer"
+      }
+    ]
+  }
+},
+  "routeCompositions": {
+  "/tap-tempo/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "one compact line reading as this page's tool title",
+          "emphasis": "lead"
+        },
+        {
+          "type": "tool",
+          "variant": "one dark panel built around the big tap pad, live BPM readou",
+          "capability": "tap-tempo"
+        },
+        {
+          "type": "prose",
+          "source": "how-to-tap"
+        },
+        {
+          "type": "prose",
+          "source": "when-to-tap"
+        },
+        {
+          "type": "faq",
+          "source": "faq"
+        },
+        {
+          "type": "actions",
+          "variant": "closing band whose one action says the tool's own verb and l"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/pricing/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "one short headline with the billing toggle beside it",
+          "emphasis": "lead"
+        },
+        {
+          "type": "cards",
+          "variant": "two plan cards side by side, the recommended one banded in a",
+          "source": "plans",
+          "collapse": "stack"
+        },
+        {
+          "type": "table",
+          "variant": "grouped rows, recommended column tinted",
+          "source": "comparison",
+          "mobilePresentation": "cards"
+        },
+        {
+          "type": "faq",
+          "variant": "collapsed questions opening to answers",
+          "source": "faq"
+        },
+        {
+          "type": "prose",
+          "source": "trust",
+          "emphasis": "quiet"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/bpm-finder-comparison/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "emphasis": "lead"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 8,
+              "children": [
+                {
+                  "type": "prose",
+                  "source": "rivals-first"
+                },
+                {
+                  "type": "table",
+                  "variant": "deciding facts as scannable rows, honest where a rival wins",
+                  "source": "verdict-table",
+                  "mobilePresentation": "cards"
+                },
+                {
+                  "type": "prose",
+                  "source": "method-notes"
+                }
+              ]
+            },
+            {
+              "type": "aside",
+              "span": 4,
+              "sticky": true,
+              "collapse": "stack",
+              "children": [
+                {
+                  "type": "prose",
+                  "source": "which-one"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "source": "closing"
+        },
+        {
+          "type": "actions",
+          "variant": "one action saying the tool's own verb, linking to the home t"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/contact/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "emphasis": "lead"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 7,
+              "children": [
+                {
+                  "type": "form",
+                  "variant": "the site's working message form with a sent/failed status li",
+                  "capability": "contact-message",
+                  "children": [
+                    {
+                      "type": "input",
+                      "label": "Your name",
+                      "name": "name",
+                      "required": true
+                    },
+                    {
+                      "type": "input",
+                      "label": "Your email",
+                      "name": "email",
+                      "required": true,
+                      "inputType": "email"
+                    },
+                    {
+                      "type": "textarea",
+                      "label": "Your message",
+                      "name": "message",
+                      "required": true
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "span": 5,
+              "children": [
+                {
+                  "type": "prose",
+                  "source": "write-to-us"
+                },
+                {
+                  "type": "prose",
+                  "source": "wrong-results"
+                },
+                {
+                  "type": "prose",
+                  "source": "features-and-billing"
+                },
+                {
+                  "type": "prose",
+                  "source": "what-we-cannot-help"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "one compact line reading as the tool's title, nothing above",
+          "emphasis": "lead"
+        },
+        {
+          "type": "tool",
+          "variant": "one dark panel: drop well left, big-numeral result side righ",
+          "capability": "bpm-finder"
+        },
+        {
+          "type": "prose",
+          "variant": "one-line short answer under the tool",
+          "emphasis": "quiet"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 8,
+              "children": [
+                {
+                  "type": "prose",
+                  "source": "how-it-works"
+                },
+                {
+                  "type": "prose",
+                  "source": "accuracy"
+                }
+              ]
+            },
+            {
+              "type": "aside",
+              "span": 4,
+              "sticky": true,
+              "collapse": "stack",
+              "children": [
+                {
+                  "type": "prose",
+                  "source": "privacy"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "source": "faq"
+        },
+        {
+          "type": "actions",
+          "variant": "closing band whose one action says the tool's own verb and l",
+          "motion": "none"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  }
+},
+  "capabilities": [
+  {
+    "id": "contact-message",
+    "title": "Contact message",
+    "summary": "Sanitizes the visitor's message fields and hands them to the site's contact delivery with a sent/failed status line",
+    "operation": "text-transform",
+    "params": {
+      "pipeline": [
+        "strip-html",
+        "collapse-whitespace",
+        "trim"
+      ],
+      "sourceInput": "message"
+    },
+    "execution": "client",
+    "privacy": "in-browser",
+    "privacyNote": "only the owner reads the message",
+    "inputs": [
+      {
+        "id": "name",
+        "kind": "text",
+        "label": "Your name",
+        "required": true
+      },
+      {
+        "id": "message",
+        "kind": "text",
+        "label": "Your message",
+        "required": true,
+        "multiline": true
+      }
+    ],
+    "outputs": [
+      {
+        "kind": "text",
+        "label": "Confirmation that the message was sent"
+      }
+    ],
+    "states": {
+      "idle": "form ready, nothing sent",
+      "working": "sending the message",
+      "success": "status line confirms the message was sent",
+      "error": "status line says sending failed and what to check",
+      "empty": "No result yet"
+    },
+    "validation": [],
+    "limits": {
+      "maxInputBytes": 20000,
+      "notes": "plain text only"
+    },
+    "telemetry": [
+      "contact-message-run"
+    ]
+  }
+],
+  "toolSpecs": [
+  {
+    "id": "bpm-finder",
+    "title": "BPM & Key Finder",
+    "jtbd": "For each audio or video file the visitor drops, decode it in the browser, estimate its tempo and musical key, and display BPM to one decimal, the key with Camelot code, a confidence note, and half/double-time alternatives on a result card.",
+    "inputs": [
+      {
+        "id": "file",
+        "kind": "file",
+        "label": "Drop an audio or video file",
+        "required": true,
+        "multiple": true,
+        "typical": {
+          "kind": "song",
+          "profile": "any audio or video file with a musical beat — MP3, WAV, FLAC, M4A or MP4 — one at a time or a small set"
+        }
+      }
+    ],
+    "output": {
+      "label": "Result card",
+      "description": "One card per file: BPM to one decimal, key with Camelot code, a confidence note, half/double-time alternatives, and Copy / Export CSV actions"
+    },
+    "acceptance": [
+      {
+        "id": "decodes-wav",
+        "given": {},
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "BPM"
+          },
+          {
+            "kind": "contains",
+            "value": "Key"
+          },
+          {
+            "kind": "contains",
+            "value": "Camelot"
+          }
+        ],
+        "files": {
+          "file": {
+            "base64": "UklGRsQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAIAZGF0YQwAAAAggggggggggggggggg",
+            "mimeType": "audio/wav",
+            "name": "click.wav"
+          }
+        },
+        "expectedState": "success"
+      },
+      {
+        "id": "rejects-non-audio",
+        "given": {},
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "audio"
+          }
+        ],
+        "files": {
+          "file": {
+            "base64": "bm90IGF1ZGlvCg==",
+            "mimeType": "text/plain",
+            "name": "notes.txt"
+          }
+        },
+        "expectedState": "error"
+      }
+    ],
+    "execution": "client",
+    "privacy": "in-browser",
+    "privacyNote": "The drop well states files never leave the device; the build review must confirm zero uploads before shipping that line."
+  },
+  {
+    "id": "tap-tempo",
+    "title": "Tap Tempo",
+    "jtbd": "Record each visitor press as a beat interval, average the last presses live, and display the tapped BPM, updating on every tap with a reset control.",
+    "inputs": [
+      {
+        "id": "taps",
+        "kind": "text",
+        "label": "Tap the pad — or paste tap intervals in milliseconds",
+        "typical": {
+          "kind": "text",
+          "profile": "a comma-separated list of beat intervals in milliseconds, as the pad records them"
+        }
+      }
+    ],
+    "output": {
+      "label": "Tapped BPM",
+      "description": "The live average of the last presses shown as BPM to one decimal, updating on every tap, with a Reset control beside the pad"
+    },
+    "acceptance": [
+      {
+        "id": "steady-120",
+        "given": {
+          "taps": "500,500,500,500"
+        },
+        "expect": [
+          {
+            "kind": "equals",
+            "value": "120.0"
+          },
+          {
+            "kind": "contains",
+            "value": "Reset"
+          }
+        ],
+        "expectedState": "success"
+      },
+      {
+        "id": "slower-100",
+        "given": {
+          "taps": "600,600,600"
+        },
+        "expect": [
+          {
+            "kind": "equals",
+            "value": "100.0"
+          }
+        ],
+        "expectedState": "success"
+      },
+      {
+        "id": "half-time-60",
+        "given": {
+          "taps": "1000,1000,1000"
+        },
+        "expect": [
+          {
+            "kind": "equals",
+            "value": "60.0"
+          }
+        ],
+        "expectedState": "success"
+      }
+    ],
+    "execution": "client",
+    "privacy": "in-browser",
+    "privacyNote": "No network call, no storage."
+  }
+],
+  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":[],"toolPromises":["For each audio or video file the visitor drops, decode it in the browser, estimate its tempo and musical key, and display BPM to one decimal, the key with Camelot code, a confidence note, and half/double-time alternatives on a result card.","Record each visitor press as a beat interval, average the last presses live, and display the tapped BPM, updating on every tap with a reset control."],"requiresAuth":true,"requiresBilling":false},
+  "publicSalesAllowed": false,
+  "freeFirstLaunch": {"reason":"no_domain","deferred":["own_domain","google_sign_in","payment_platform"]},
+  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "demandSelectionHash": "cd4c0eca43f12dfc857bf6e8271d31240bf248cff5892508e3cf3f51a4a48f9a",
+  "assetPlan": [
+  {
+    "path": "/images/entities/pricing-price.svg",
+    "subject": "Price",
+    "purpose": "",
+    "alt": "Price",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "pricing-price",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/pricing-batch-files.svg",
+    "subject": "Files per batch",
+    "purpose": "",
+    "alt": "Files per batch",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "pricing-batch-files",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/pricing-batch-runs.svg",
+    "subject": "Batch runs per day",
+    "purpose": "",
+    "alt": "Batch runs per day",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "pricing-batch-runs",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/pricing-csv-exports.svg",
+    "subject": "CSV exports per day",
+    "purpose": "",
+    "alt": "CSV exports per day",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "pricing-csv-exports",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/pricing-core-analysis.svg",
+    "subject": "Tempo and key analysis, tap tempo",
+    "purpose": "",
+    "alt": "Tempo and key analysis, tap tempo",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "pricing-core-analysis",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/cmp-shipsite.svg",
+    "subject": "Free BPM Finder Online",
+    "purpose": "",
+    "alt": "Free BPM Finder Online",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "cmp-shipsite",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/cmp-tunebat.svg",
+    "subject": "Tunebat Analyzer",
+    "purpose": "",
+    "alt": "Tunebat Analyzer",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "cmp-tunebat",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/cmp-songbpm.svg",
+    "subject": "SongBPM",
+    "purpose": "",
+    "alt": "SongBPM",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "cmp-songbpm",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/cmp-vocalremover.svg",
+    "subject": "vocalremover.org finder",
+    "purpose": "",
+    "alt": "vocalremover.org finder",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "cmp-vocalremover",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/cmp-bpmonline.svg",
+    "subject": "beatsperminuteonline",
+    "purpose": "",
+    "alt": "beatsperminuteonline",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "cmp-bpmonline",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  }
+],
+  "recipeCss": ".ss-header{background:var(--surface)}\n.ss-footer{background:var(--surface)}\n \ndetails.faq{background:var(--surface);border-radius:10px;padding:16px 20px;margin-bottom:12px}\n \n.ss-primary{background:var(--accent);color:var(--on-accent);border:0;border-radius:8px;padding:14px 28px;font-weight:700;cursor:pointer}\n.ss-primary:hover{background:#FFC262}\n.ss-primary:active{background:#E8A223}\n.ss-primary[aria-disabled=\"true\"]{opacity:.45;cursor:not-allowed}\n \nbutton.ss-secondary{background:var(--surface-alt);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:12px 22px;font-weight:700;cursor:pointer}\nbutton.ss-secondary:hover{border-color:var(--text-quiet);color:var(--accent)}\nbutton.ss-secondary:active{background:#2A3956}\n \n \n \n \n \n \n@media (prefers-reduced-motion: reduce){ *{animation:none!important;transition:none!important} }\n*/",
+  "qualityData": {"cloudUploads":true,"retentionDays":0,"donation":false,"uploadNotice":{"notice":"Uploaded files are used for this job only and deleted when it finishes.","optOut":""}},
+  "qualityContractVersion": "site-factory-v2.1@2.1.0",
+  "runtimeCapabilityTruth": {
+  "executableCapabilityIds": [
+    "contact-message",
+    "bpm-finder",
+    "tap-tempo"
+  ],
+  "authE2E": false,
+  "billingE2E": false,
+  "backendMode": "WORKER_REQUIRED"
+},
+  "fontLinks": ["https://fonts.googleapis.com/css2?family=Karla:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@400;700&display=swap"],
+  "ogImage": null,
+  "brandLogo": "/brand/logo.svg",
+  "footerGroups": [
+  {
+    "title": "Tool",
+    "links": [
+      {
+        "label": "BPM Finder",
+        "href": "/"
+      },
+      {
+        "label": "Tap Tempo",
+        "href": "/tap-tempo/"
+      },
+      {
+        "label": "Pricing",
+        "href": "/pricing/"
+      },
+      {
+        "label": "Comparison",
+        "href": "/bpm-finder-comparison/"
+      }
+    ]
+  },
+  {
+    "title": "Trust",
+    "links": [
+      {
+        "label": "Privacy",
+        "href": "/privacy/"
+      },
+      {
+        "label": "Terms",
+        "href": "/terms/"
+      },
+      {
+        "label": "Cookies",
+        "href": "/cookies/"
+      },
+      {
+        "label": "Refunds",
+        "href": "/refund/"
+      }
+    ]
+  },
+  {
+    "title": "Help",
+    "links": [
+      {
+        "label": "Contact",
+        "href": "/contact/"
+      }
+    ]
+  }
+],
+  "footerNote": "Free BPM Finder Online is an independent site run by its owner. Audio is analyzed in your browser and never uploaded; detected tempos and keys are estimates, not guarantees."
+}

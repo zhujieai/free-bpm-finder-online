@@ -1,0 +1,44 @@
+{
+  "title": "Terms of Service – Free BPM Finder Online",
+  "description": "The terms that govern your use of Free BPM Finder Online, its tools and its Pro subscription.",
+  "h1": "Terms of Service",
+  "heroText": "",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "using-the-site",
+      "title": "Using the site",
+      "body": "Free BPM Finder Online estimates the tempo and musical key of audio and video files you drop into it, and gives you a tap tempo page that counts your taps into a BPM. Both tools run in your browser. You may use them for any lawful purpose, including commercial work such as beatmatching a DJ set. You may not scrape the site, resell it as your own service, or use it to break the law."
+    },
+    {
+      "id": "your-files",
+      "title": "Your files stay yours",
+      "body": "Files you analyze are decoded on your own device and never uploaded to us, so we never receive, store or see them. Nothing in these terms transfers any right in your music. You keep all rights to the files you drop in and to the results you read off the page."
+    },
+    {
+      "id": "results",
+      "title": "Results are estimates",
+      "body": "Tempo detection and key detection are estimates from the audio signal. The BPM, the key with its Camelot wheel code and the confidence note are guides, not certified facts, and they can be wrong on unusual recordings. Check a result before you rely on it, especially for work you get paid for."
+    },
+    {
+      "id": "subscriptions",
+      "title": "Pro subscriptions",
+      "body": "The Pro plan costs $5.99 a month, or $39 a year. Pro raises what the file tools can do in one batch to 100 files, allows 50 batch runs per day and 200 CSV exports per day. Subscriptions renew until you cancel, and cancelling stops the next charge. The free tools keep working with no account at all."
+    },
+    {
+      "id": "liability",
+      "title": "Liability",
+      "body": "The site is provided as is, with no warranty of fitness for a particular purpose. To the extent the law allows, the owner is not liable for losses caused by a wrong BPM or key, a lost file, or a failed batch run. Nothing here removes rights you have under consumer law that cannot be waived."
+    },
+    {
+      "id": "independence",
+      "title": "Independence",
+      "body": "Free BPM Finder Online is an independent site run by its owner. It is not affiliated with, endorsed by or connected to any other BPM or key service named anywhere on this site, including Tunebat, vocalremover.org and other BPM and key sites named in the comparison. Their names appear only to describe what else exists, as facts about those sites."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Terms of Service – Free BPM Finder Online"
+  }
+}

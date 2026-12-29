@@ -1,0 +1,98 @@
+{
+  "title": "Tap Tempo Online – Free BPM Tapper | Free BPM Finder Online",
+  "description": "Tap any key along with a beat and watch the live BPM settle to a steady average. A free tap tempo tool that runs in your browser — no account, nothing to install.",
+  "h1": "Tap Tempo Online – Free BPM Tapper",
+  "heroText": "Tap along with the beat and this BPM tapper turns your presses into a live tempo reading, updating on every tap and settling to a steady average. It is the fast way to get the beats per minute of a song playing out loud, a metronome click, or a rhythm in your head — no file, no upload, no account. When you do have a file, the [full BPM and key finder](/) gives you tempo and key detection in one pass.",
+  "ctas": [
+    {
+      "label": "Start tapping",
+      "href": "/tap-tempo/",
+      "primary": true
+    },
+    {
+      "label": "Analyze a file instead",
+      "href": "/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-to-tap",
+      "title": "How to tap tempo",
+      "body": "Counting beats per minute by hand means counting for a full minute and dividing. Tapping gives you the same number in a few seconds.",
+      "steps": [
+        {
+          "title": "Start the song",
+          "body": "Play the track out loud or in headphones. Any source works: a streaming app, vinyl, a video, a live drummer."
+        },
+        {
+          "title": "Tap on every beat",
+          "body": "Press the tap button or a key once per beat — on the kick, the snare, or wherever you feel the pulse. Keep your taps even."
+        },
+        {
+          "title": "Watch the reading settle",
+          "body": "The tool records each press as a beat interval and averages your last presses, so the displayed BPM updates live with every tap and steadies out after five or six."
+        },
+        {
+          "title": "Reset and try again",
+          "body": "A reset control clears the reading. If the first attempt drifts, reset, and tap only the section where the tempo is rock steady — intros and outros often are not."
+        }
+      ]
+    },
+    {
+      "id": "when-to-tap",
+      "title": "When tapping beats a file",
+      "body": "Tapping is not the fallback — for some jobs it is the better instrument.",
+      "items": [
+        {
+          "title": "No file to drop",
+          "body": "A song on Spotify, a record on the deck, a band rehearsal: there is nothing to drop in a file box. Tapping reads the pulse straight from the air."
+        },
+        {
+          "title": "Tempo that drifts",
+          "body": "Live takes and old recordings speed up and slow down. Tap the exact section you will mix into, and the average reflects that section, not the whole song."
+        },
+        {
+          "title": "Checking your own timing",
+          "body": "Drummers and producers tap along with their own playing to see whether the tempo they think they are playing is the tempo they are actually playing."
+        },
+        {
+          "title": "What the others do",
+          "body": "The BPM tappers already online cover the same ground: [beatsperminuteonline](https://www.beatsperminuteonline.com) pairs its tapper with ads and a paid ad-free pass, and [VocalRemover](https://vocalremover.org/tap-tempo) keeps one in its toolkit (both read 29 Dec 2026). This one is free, ad-free and needs no account."
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "title": "Tap tempo questions",
+      "body": "Short answers to what tappers ask first — how many taps make the reading trustworthy, why it can differ from the file finder, and what it costs."
+    }
+  ],
+  "faq": [
+    {
+      "question": "How many taps do I need for an accurate BPM?",
+      "answer": "The reading updates from your very first tap but wobbles at first; after five or six even taps it settles into a stable average. The tool averages your most recent presses, so if your tapping drifts, the reading follows the section you tapped last. Reset and tap again for a cleaner number."
+    },
+    {
+      "question": "Why is my tapped BPM different from the file finder's result?",
+      "answer": "Tapping measures the section you tapped; the file analysis averages the whole recording. A track that speeds up, or one whose intro sits at half the main tempo, will give different answers on the two tools. Both are honest readings — use the one that matches the part of the song you are working with, or see how the two tools differ in our [BPM finder comparison](/bpm-finder-comparison/)."
+    },
+    {
+      "question": "Does tapping need an account or payment?",
+      "answer": "No. Tap tempo is free with no account, no daily limit and no ads in your way. If you later want whole-folder batch analysis in the cloud for set preparation — CSV export of your results is already free here — that is what the [Pro plans](/pricing/) add."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Tap Tempo Online – Free BPM Tapper",
+    "applicationCategory": "MultimediaApplication",
+    "operatingSystem": "Any",
+    "description": "Free browser tap tempo tool: press along with any beat and get a live BPM that settles to a steady average, with a reset control.",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "title": "Cookies – Free BPM Finder Online",
+  "description": "How Free BPM Finder Online uses cookies and what stays on your device when you use the tools.",
+  "h1": "Cookies",
+  "heroText": "",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "what-we-store",
+      "title": "What this site stores",
+      "body": "The BPM and key tools do their work in your browser, so the audio you drop in never reaches a server. Your browser keeps a few small preferences between visits, such as the theme you picked and whether you have seen an onboarding note. These live in your browser's own storage and you can clear them any time from your browser settings."
+    },
+    {
+      "id": "no-ad-tracking",
+      "title": "No advertising trackers",
+      "body": "This site sets no advertising cookies and loads no third-party ad trackers. The tap tempo page and the file tools send nothing about your use anywhere. Pages keep no cross-site profile of you, and there is nothing here to opt out of beyond the browser storage described above."
+    },
+    {
+      "id": "sign-in-storage",
+      "title": "Pro sign-in storage",
+      "body": "If you sign in for a Pro plan, a session token is stored so the site can recognize your plan on your next visit. Deleting that token signs you out. It carries no audio data and no reading history, because find song bpm and key results are never stored by us."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Cookies – Free BPM Finder Online"
+  }
+}

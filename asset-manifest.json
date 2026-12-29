@@ -1,0 +1,15 @@
+{
+  "available": [
+    "/images/entities/pricing-price.svg",
+    "/images/entities/pricing-batch-files.svg",
+    "/images/entities/pricing-batch-runs.svg",
+    "/images/entities/pricing-csv-exports.svg",
+    "/images/entities/pricing-core-analysis.svg",
+    "/images/entities/cmp-shipsite.svg",
+    "/images/entities/cmp-tunebat.svg",
+    "/images/entities/cmp-songbpm.svg",
+    "/images/entities/cmp-vocalremover.svg",
+    "/images/entities/cmp-bpmonline.svg"
+  ],
+  "missing": []
+}

@@ -1,0 +1,204 @@
+{
+  "title": "Best BPM Finder Online – Honest Comparison | Free BPM Finder Online",
+  "description": "An honest comparison of Tunebat, SongBPM, vocalremover.org, beatsperminuteonline and Free BPM Finder Online on tempo, key, privacy and price.",
+  "h1": "Best BPM Finder Online: An Honest Comparison",
+  "heroText": "The best BPM finder online depends on what you are holding: a file you own, a song you can name, or a beat you can tap. Each of the four tools below wins at one of those jobs, and we say where each beats us before we claim anything for our own finder.",
+  "ctas": [
+    {
+      "label": "Check a track's BPM now",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "rivals-first",
+      "title": "Where the other tools are stronger",
+      "body": "Start with the honest part. A beats-per-minute tool is not one product: a database lookup, a file analyzer and a tap bpm counter solve different problems, and the four rivals we read cover them better in places than we do. Each claim below links to the rival's own page, read on 29 December 2026.",
+      "items": [
+        {
+          "title": "Tunebat — the bigger database",
+          "body": "Tunebat lists key and BPM for over 100 million tracks and runs a free in-browser analyzer of its own. Its High Accuracy key detection mode is reserved for Pro users, and its suite adds vocal separation and mastering."
+        },
+        {
+          "title": "SongBPM — lookup by song name",
+          "body": "For a recording you can name, SongBPM's song database answers faster than any upload: search the title, get the key, duration and BPM, with links to Spotify, Apple Music and Amazon for the track it matched."
+        },
+        {
+          "title": "vocalremover.org — the wider free suite",
+          "body": "Its key and BPM finder analyzes multiple files at once and states its results plainly, and the same site adds a pitch shifter to transpose a song's key and tempo, plus its own tap tempo page — all serverless and free."
+        },
+        {
+          "title": "beatsperminuteonline — counting by hand",
+          "body": "When there is no file at all, tapping to the beat on beatsperminuteonline gives a BPM in seconds; an ad-free Premium Pass removes its advertising. Our [tap tempo page](/tap-tempo/) does the same job with a reset control."
+        }
+      ]
+    },
+    {
+      "id": "verdict-table",
+      "title": "The verdict table",
+      "body": "If your job is an mp3 bpm number for a track on your own drive, an upload beats a database: only a real file gives half-time and double-time readings and a confidence note, and only an analyzer states its beats per minute to one decimal place. The table lines the five tools up on that basis.",
+      "items": [
+        {
+          "title": "Reading the tempo column",
+          "body": "BPM by genre is context no row can carry: house usually sits near 120–130, drum and bass near 170–180. A reading far outside your track's expected range may be a half-time or double-time match, so check the alternatives before you trust one number."
+        },
+        {
+          "title": "Reading the price column",
+          "body": "Free here means the core job, not the whole suite. Every rival above does its main job without payment; what costs money is accuracy modes, ad removal or features beyond tempo and key, and each row links to the page where that is stated."
+        }
+      ],
+      "table": {
+        "caption": "Five BPM finders, compared on the same questions",
+        "columns": [
+          "Tool",
+          "How you get a result",
+          "Tempo detail",
+          "Key detail",
+          "Files stay on device",
+          "Price signal"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Free BPM Finder Online",
+              "Upload or drag a file, or tap",
+              "BPM to one decimal, half/double-time",
+              "Key with Camelot code and a confidence note",
+              "Yes — analysis runs in your browser",
+              "Free; Pro from $5.99/mo"
+            ],
+            "status": "working",
+            "recordKey": "cmp-shipsite",
+            "observedAt": "2026-12-29",
+            "sourceUrl": "https://site.example/"
+          },
+          {
+            "cells": [
+              "Tunebat Analyzer",
+              "Upload audio, or search its database",
+              "BPM per track",
+              "Key and Camelot; High Accuracy mode is Pro",
+              "Yes — files never uploaded",
+              "Free analyzer; Pro for accuracy mode"
+            ],
+            "status": "working",
+            "recordKey": "cmp-tunebat",
+            "evidenceRefs": [
+              "ev_014",
+              "ev_016"
+            ],
+            "observedAt": "2026-12-29",
+            "sourceUrl": "https://tunebat.com/Analyzer"
+          },
+          {
+            "cells": [
+              "SongBPM",
+              "Search by song title",
+              "BPM per matched track",
+              "Key per matched track",
+              "Nothing to upload",
+              "Free, ad-supported"
+            ],
+            "status": "working",
+            "recordKey": "cmp-songbpm",
+            "evidenceRefs": [
+              "ev_013"
+            ],
+            "observedAt": "2026-12-29",
+            "sourceUrl": "https://songbpm.com/"
+          },
+          {
+            "cells": [
+              "vocalremover.org finder",
+              "Upload one or more files, or tap",
+              "BPM estimate",
+              "Key and scale",
+              "Yes — serverless app",
+              "Free, donation-supported"
+            ],
+            "status": "working",
+            "recordKey": "cmp-vocalremover",
+            "evidenceRefs": [
+              "ev_018"
+            ],
+            "observedAt": "2026-12-29",
+            "sourceUrl": "https://vocalremover.org/key-bpm-finder"
+          },
+          {
+            "cells": [
+              "beatsperminuteonline",
+              "Tap to the beat",
+              "BPM from your taps",
+              "None",
+              "Nothing to upload",
+              "Free; ad-free Premium Pass"
+            ],
+            "status": "working",
+            "recordKey": "cmp-bpmonline",
+            "evidenceRefs": [
+              "ev_019"
+            ],
+            "observedAt": "2026-12-29",
+            "sourceUrl": "https://www.beatsperminuteonline.com/"
+          }
+        ],
+        "lastCheckedAt": "2026-12-29"
+      }
+    },
+    {
+      "id": "method-notes",
+      "title": "How we compared",
+      "body": "We read each rival's own page on 29 December 2026 and recorded what it offers, how a visitor gets a result and what costs money. We did not run accuracy benchmarks against a reference library, so no row claims a lab-tested error rate; readings depend on the file itself. Claims about a rival's paid tiers come from that rival's pricing or product page, not from hearsay.",
+      "items": [
+        {
+          "title": "What we checked",
+          "body": "Result method (upload, search or tap), tempo and key detail, whether files leave the device, and the first price a visitor meets."
+        },
+        {
+          "title": "What a buyer should re-check",
+          "body": "Suites change. Before you pay any of these tools, confirm the current limits on their own pages — the links in the table go there."
+        }
+      ]
+    },
+    {
+      "id": "which-one",
+      "title": "Which one fits your job",
+      "body": "Name the job and the choice makes itself.",
+      "items": [
+        {
+          "title": "One file, fast",
+          "body": "You have the audio on your drive and want tempo and key now. Use the [free BPM and key finder](/) — the result card appears right on the page."
+        },
+        {
+          "title": "A track you can name",
+          "body": "Search SongBPM before uploading anything; the database match takes seconds."
+        },
+        {
+          "title": "A whole library",
+          "body": "Batch work is where Pro earns its keep: 100 files per run with CSV export for your crates."
+        }
+      ]
+    },
+    {
+      "id": "closing",
+      "title": "Ready to check a track",
+      "body": "The comparison ends where our tool starts."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Best BPM Finder Online: An Honest Comparison",
+    "description": "Where Tunebat, SongBPM, vocalremover.org and beatsperminuteonline are stronger, and where a free browser analyzer wins.",
+    "author": {
+      "@type": "Organization",
+      "name": "Free BPM Finder Online"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Free BPM Finder Online"
+    },
+    "about": "Comparison of online BPM finders"
+  }
+}
